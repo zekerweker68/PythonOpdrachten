@@ -1,0 +1,1 @@
+from class.bestand import Persoon
