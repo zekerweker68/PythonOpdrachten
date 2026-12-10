@@ -4,3 +4,4 @@ try:
   print(getal1 / getal2)
 except ZeroDivisionError:
   print("Kan geen 0 gebruiken voor delen.")
+#yo
